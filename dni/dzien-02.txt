@@ -1,0 +1,23 @@
+## Dzień 2: Taksówka
+
+**Po tej lekcji umiesz** dogadać się z kierowcą co do adresu i ceny.
+
+- **Powtórka:** błędy i zdania z dni: 1.
+- **Słuchanie:** Zapisz pięć słów związanych z lotniskiem i ułóż z dwóch własne zdania. [BBC Real Easy English, na liście wybierz „Talking about airports”](https://www.bbc.co.uk/learningenglish/english/features/real-easy-english)
+- **Scenka:** Ustalasz z kierowcą adres i cenę, a po drodze słyszysz, że cena była za osobę.
+  - Rola nauczycielki: You are a taxi driver at the airport. Agree on a price. Later say the price was per person. Student's goal: get to the hotel for the agreed price.
+- **Powrót do scenki z dnia 1:** jedno podejście, bez zaglądania do zdań.
+- **Zamknięcie:** minuta mówienia o tym, co dziś ćwiczyła.
+- **Poza lekcją, jedno polecenie dla AI:** „Summarise this text in three short sentences. Use simple English.”
+
+| Po polsku | Po angielsku |
+|---|---|
+| Zawiezie mnie Pan pod ten adres? | Can you take me to this address? |
+| Czy to cena za wszystko? | Is that the total price? |
+| Czy to za osobę, czy za samochód? | Is that per person or for the car? |
+| Zamówiłam auto w aplikacji. | I booked a car in the app. |
+| Stoję przy wyjściu z przylotów. | I'm at the arrivals exit. |
+| Czy może Pan zwolnić? | Could you slow down, please? |
+| Proszę stanąć przy bankomacie. | Can you stop at an ATM, please? |
+| Może mnie Pan tu wysadzić. | You can drop me off here. |
+
